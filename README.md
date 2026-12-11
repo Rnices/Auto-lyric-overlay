@@ -13,4 +13,6 @@ Real-time desktop auto-lyrics overlay for YouTube Music and Discord with synced 
    git clone [https://github.com/Rizkizq/Auto-lyric-overlay.git](https://github.com/Rizkizq/Auto-lyric-overlay.git)
    cd Auto-lyric-overlay
 pip install -r requirements.txt
+
 python main.py
+
